@@ -20,8 +20,7 @@ This dataset is suitable for binary classification because the target variable i
 
 ## c. GitHub Repository Link
 
-GitHub Repository: [https://github.com/jchauhan0205-ship-it/Breast-Cancer-Wisconsin](https://github.com/2025ac05098-dot/Breast-Cancer-Classification.git)
-
+GitHub Repository: https://github.com/2025ac05098-dot/Breast-Cancer-Classification.git
 This repository contains all required project files, including the Python source code, trained models, dataset, and documentation.
 
 ## d. Models Used
